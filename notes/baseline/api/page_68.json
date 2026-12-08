@@ -1,0 +1,25 @@
+{
+  "id": 68,
+  "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/68/",
+    "first_published_at": "2019-02-15T07:42:52.978000Z",
+    "html_url": "http://127.0.0.1:8000/blog/bread-circuses/",
+    "locale": "en",
+    "parent": {
+      "id": 61,
+      "meta": {
+        "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+        "html_url": "http://127.0.0.1:8000/blog/",
+        "type": "blog.BlogIndexPage"
+      },
+      "title": "Blog"
+    },
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "bread-circuses",
+    "type": "blog.BlogPage"
+  },
+  "title": "Bread and Circuses"
+}

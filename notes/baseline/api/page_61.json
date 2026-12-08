@@ -1,0 +1,25 @@
+{
+  "id": 61,
+  "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+    "first_published_at": "2019-02-10T16:25:47.179000Z",
+    "html_url": "http://127.0.0.1:8000/blog/",
+    "locale": "en",
+    "parent": {
+      "id": 60,
+      "meta": {
+        "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+        "html_url": "http://127.0.0.1:8000/",
+        "type": "base.HomePage"
+      },
+      "title": "Welcome to the Wagtail Bakery!"
+    },
+    "search_description": "",
+    "seo_title": "Wagtail Bakeries Blog",
+    "show_in_menus": true,
+    "slug": "blog",
+    "type": "blog.BlogIndexPage"
+  },
+  "title": "Blog"
+}

@@ -1,0 +1,25 @@
+{
+  "id": 64,
+  "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/64/",
+    "first_published_at": "2019-02-10T16:39:55.909000Z",
+    "html_url": "http://127.0.0.1:8000/locations/new-york/",
+    "locale": "en",
+    "parent": {
+      "id": 63,
+      "meta": {
+        "detail_url": "http://127.0.0.1:8000/api/v2/pages/63/",
+        "html_url": "http://127.0.0.1:8000/locations/",
+        "type": "locations.LocationsIndexPage"
+      },
+      "title": "Locations"
+    },
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "new-york",
+    "type": "locations.LocationPage"
+  },
+  "title": "Hof"
+}

@@ -1,0 +1,65 @@
+{
+  "<empty>": {
+    "count": 0,
+    "results_in_view_order": []
+  },
+  "baguette": {
+    "count": 1,
+    "results_in_view_order": [
+      {
+        "id": 40,
+        "title": "Baguette"
+      }
+    ]
+  },
+  "bread": {
+    "count": 6,
+    "results_in_view_order": [
+      {
+        "id": 39,
+        "title": "Bagel"
+      },
+      {
+        "id": 57,
+        "title": "Black bread"
+      },
+      {
+        "id": 68,
+        "title": "Bread and Circuses"
+      },
+      {
+        "id": 72,
+        "title": "The Great Icelandic Baking Show"
+      },
+      {
+        "id": 73,
+        "title": "The Joy of (Baking) Soda"
+      },
+      {
+        "id": 74,
+        "title": "The Greatest Thing Since Sliced Bread"
+      }
+    ]
+  },
+  "london": {
+    "count": 0,
+    "results_in_view_order": []
+  },
+  "sourdough": {
+    "count": 1,
+    "results_in_view_order": [
+      {
+        "id": 74,
+        "title": "The Greatest Thing Since Sliced Bread"
+      }
+    ]
+  },
+  "tea": {
+    "count": 0,
+    "results_in_view_order": []
+  },
+  "zzzz-no-hit": {
+    "count": 0,
+    "results_in_view_order": []
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "documents_list": {
+    "path": "/api/v2/documents/?",
+    "status": [
+      200
+    ]
+  },
+  "images_list": {
+    "path": "/api/v2/images/?",
+    "status": [
+      200,
+      200
+    ]
+  },
+  "page_3": {
+    "status": 200
+  },
+  "page_34": {
+    "status": 200
+  },
+  "page_35": {
+    "status": 200
+  },
+  "page_36": {
+    "status": 200
+  },
+  "page_37": {
+    "status": 200
+  },
+  "page_39": {
+    "status": 200
+  },
+  "page_40": {
+    "status": 200
+  },
+  "page_42": {
+    "status": 200
+  },
+  "page_49": {
+    "status": 200
+  },
+  "page_53": {
+    "status": 200
+  },
+  "page_57": {
+    "status": 200
+  },
+  "page_59": {
+    "status": 200
+  },
+  "page_60": {
+    "status": 200
+  },
+  "page_61": {
+    "status": 200
+  },
+  "page_62": {
+    "status": 200
+  },
+  "page_63": {
+    "status": 200
+  },
+  "page_64": {
+    "status": 200
+  },
+  "page_65": {
+    "status": 200
+  },
+  "page_66": {
+    "status": 200
+  },
+  "page_67": {
+    "status": 200
+  },
+  "page_68": {
+    "status": 200
+  },
+  "page_69": {
+    "status": 200
+  },
+  "page_70": {
+    "status": 200
+  },
+  "page_72": {
+    "status": 200
+  },
+  "page_73": {
+    "status": 200
+  },
+  "page_74": {
+    "status": 200
+  },
+  "page_76": {
+    "status": 200
+  },
+  "page_77": {
+    "status": 200
+  },
+  "page_78": {
+    "status": 200
+  },
+  "page_79": {
+    "status": 200
+  },
+  "pages_blog_all_fields": {
+    "path": "/api/v2/pages/?type=blog.BlogPage&fields=*&",
+    "status": [
+      200
+    ]
+  },
+  "pages_limit_over_max": {
+    "body": "{\n    \"message\": \"limit cannot be higher than 20\"\n}",
+    "status": 400
+  },
+  "pages_list": {
+    "path": "/api/v2/pages/?",
+    "status": [
+      200,
+      200
+    ]
+  },
+  "pages_search_bread": {
+    "path": "/api/v2/pages/?search=bread&",
+    "status": [
+      200
+    ]
+  }
+}

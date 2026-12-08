@@ -1,0 +1,48 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(notes/baseline/**)",
+      "Bash(git reset --hard *)",
+      "Bash(git rebase *)",
+      "Bash(git commit --amend *)",
+      "Bash(git commit --no-verify *)",
+      "Bash(* manage.py flush *)",
+      "Bash(* manage.py load_initial_data *)",
+      "PowerShell(git reset --hard *)",
+      "PowerShell(git rebase *)",
+      "PowerShell(git commit --amend *)",
+      "PowerShell(git commit --no-verify *)",
+      "PowerShell(* manage.py flush *)",
+      "PowerShell(* manage.py load_initial_data *)"
+    ],
+    "ask": [
+      "Edit(**/tests.py)",
+      "Edit(**/tests/**)",
+      "Edit(**/test_*.py)",
+      "Edit(notes/keep.md)",
+      "Edit(notes/problems.md)",
+      "Edit(CLAUDE.md)",
+      "Edit(**/migrations/**)",
+      "Edit(.claude/**)",
+      "Bash(git commit *)",
+      "Bash(* manage.py migrate *)",
+      "PowerShell(git commit *)",
+      "PowerShell(* manage.py migrate *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR/.venv/Scripts/python.exe\" \"$CLAUDE_PROJECT_DIR/notes/baseline_lock.py\" hook",
+            "timeout": 30,
+            "statusMessage": "baseline 잠금 확인"
+          }
+        ]
+      }
+    ]
+  }
+}

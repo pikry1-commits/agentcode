@@ -1,0 +1,36 @@
+{
+  "captured_at": "2026-12-08T07:42:57.616751+00:00",
+  "counts": {
+    "documents": 0,
+    "images": 37,
+    "pages": 31,
+    "pages_live": 31,
+    "sites": 1,
+    "tags": 13
+  },
+  "django": "4.0.10",
+  "git_commit": "e6ce35a651f0db50841713cae149db1809024bd4",
+  "pages_by_type": {
+    "base.formpage": 1,
+    "base.gallerypage": 1,
+    "base.homepage": 1,
+    "base.standardpage": 1,
+    "blog.blogindexpage": 1,
+    "blog.blogpage": 6,
+    "breads.breadpage": 11,
+    "breads.breadsindexpage": 1,
+    "locations.locationpage": 6,
+    "locations.locationsindexpage": 1,
+    "wagtailcore.page": 1
+  },
+  "python": "3.10.22",
+  "sites": [
+    {
+      "hostname": "127.0.0.1",
+      "is_default": true,
+      "port": 8000,
+      "root_page_id": 60
+    }
+  ],
+  "wagtail": "2.16.3"
+}

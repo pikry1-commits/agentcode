@@ -1,0 +1,25 @@
+{
+  "id": 74,
+  "meta": {
+    "alias_of": null,
+    "detail_url": "http://127.0.0.1:8000/api/v2/pages/74/",
+    "first_published_at": "2019-02-21T08:17:21.604000Z",
+    "html_url": "http://127.0.0.1:8000/blog/sliced-bread/",
+    "locale": "en",
+    "parent": {
+      "id": 61,
+      "meta": {
+        "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+        "html_url": "http://127.0.0.1:8000/blog/",
+        "type": "blog.BlogIndexPage"
+      },
+      "title": "Blog"
+    },
+    "search_description": "",
+    "seo_title": "",
+    "show_in_menus": false,
+    "slug": "sliced-bread",
+    "type": "blog.BlogPage"
+  },
+  "title": "The Greatest Thing Since Sliced Bread"
+}

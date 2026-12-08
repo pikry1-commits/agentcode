@@ -1,0 +1,557 @@
+[
+  {
+    "collection": "Other",
+    "file": "original_images/roberta_johnson.jpeg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 282,
+    "id": 8,
+    "sha256": "73db89dab25c0d3b1f8fc208409e8235b4e4783e9ff73f1eaae78caaf2e9bdd5",
+    "title": "Roberta Johnson",
+    "width": 300
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/breads1.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 831,
+    "id": 9,
+    "sha256": "5bb5feafbd221bbe43a4d2dc2a02c631f62f09e8f02d8a0a2d27d5d1d92c50ea",
+    "title": "Breads 1",
+    "width": 1080
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/breads2.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1151,
+    "id": 10,
+    "sha256": "393934fc028d33ddf6592efe69c39954662357e6e5ae4dec4fd45560fccdc137",
+    "title": "Breads 2",
+    "width": 1080
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/breads3.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1080,
+    "id": 11,
+    "sha256": "0d826f67d5296a044f40f736afc01008e46390085f2f5165e28c101309c3053c",
+    "title": "Breads 3",
+    "width": 1080
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/breads4.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1240,
+    "id": 12,
+    "sha256": "0cb94aa555a251037438f88f1d1ee1c85c8765cb48bfba678326835e5b22efe0",
+    "title": "Breads 4",
+    "width": 1080
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/bread5.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 600,
+    "id": 14,
+    "sha256": "ae3c3e8d28882bdce533887d23b6ce3f449aa96e52d505aefd6bf2e8bd4f7915",
+    "title": "Breads 5",
+    "width": 800
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/bread6.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 756,
+    "id": 15,
+    "sha256": "1d371fb61eb2780096c98c97abe02a43e7d6665b54337dbc6a8fe99ce808172c",
+    "title": "Breads 6",
+    "width": 1008
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/yeast.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 682,
+    "id": 21,
+    "sha256": "bcd07d754b93e28116cba817318f040c9962d44e47b0885d892e46b088ab5b99",
+    "title": "Yeast",
+    "width": 1024
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/Bedouins_making_bread.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 669,
+    "id": 22,
+    "sha256": "5e8e6e943a31c3b46860177767128de0f176086aeec7e050aa5a779fc407c221",
+    "title": "Bedouins",
+    "width": 1000
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/Olandshvedebrod_6082070226.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 664,
+    "id": 23,
+    "sha256": "a09fa2efb9a29d2c0de9194296c5e50f82d1a16ccb32a92a6d396bc74268c65d",
+    "title": "Ølandshvedebrød",
+    "width": 1000
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/soda_bread.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 481,
+    "id": 24,
+    "sha256": "86bbd8ef1fa3adbd97e197cc87e17e64bf85373413d43e032278f164ad341802",
+    "title": "Soda Bread",
+    "width": 733
+  },
+  {
+    "collection": "Bakeries",
+    "file": "original_images/sliced.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 677,
+    "id": 25,
+    "sha256": "6f84ff76056df977b9623a0b30493d7e1eacf6e35146584420a7b512e7e2c034",
+    "title": "Sandwich Bread",
+    "width": 1024
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Anadama_bread_1.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 800,
+    "id": 26,
+    "sha256": "0e67d7ea19f03e4d400e38f283a009d2e9f23c862fe71ab9ef0104bc1cfdc595",
+    "title": "Anadama_bread",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 541,
+    "id": 28,
+    "sha256": "3043b4a8626faebd0997c9b557d220b71603fc73563223491aa9e9decb642043",
+    "title": "Appam",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Arepa_asada.JPG",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 900,
+    "id": 29,
+    "sha256": "ad9ff8792ed59bba823381b9e3a00d86a9ee767612429bf14e31184dd200ae73",
+    "title": "Arepa",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Bagel.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1038,
+    "id": 30,
+    "sha256": "ff01325b5f91756cc1b20f6d40dad0acc2890117721a4f9084783a16d75bbaa5",
+    "title": "Bagel",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 583,
+    "id": 31,
+    "sha256": "80742af34817fe4c43aea5e4324309a9a5da06b2146e0bfd3e252f5b83933531",
+    "title": "Baguette",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Bammies.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 1078,
+    "id": 32,
+    "sha256": "618a9c098e6e8aaf9bc1271bd35db09bf11dd8a71e1cc6b64a4ed422bc1f9da3",
+    "title": "Bammies",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Bazin.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 900,
+    "id": 33,
+    "sha256": "c1b527cb6c5af55947c65a3ab8085d1ac26eb44cd92e1c089edb3bd455c5085d",
+    "title": "Bazin",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Bean-jam-bunanpankatori-cityjapan.JPG",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 640,
+    "id": 34,
+    "sha256": "61d30d37ffa4b5c56fd7c278f52b305b5a4bc82801efeaf8c5e5f28425cfe65e",
+    "title": "Bunanpankatori",
+    "width": 800
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Belgische_waffeln.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 910,
+    "id": 35,
+    "sha256": "2c405d6e652f3aedd75d91f5a245a09331d726764717412c154dbd4bf1fe29b3",
+    "title": "Belgian Waffle",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Bolani_Afghan_bread_01.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 960,
+    "id": 36,
+    "sha256": "48e0f88395cdcd1909474c87489fc756af1ec5f256a6d47ffce06d5dfdf41f81",
+    "title": "Afghan Bolani",
+    "width": 1280
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Breads_1.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 796,
+    "id": 37,
+    "sha256": "b055d5233beb4c92ffa6e2fc3ae0ae73fafe70e23590abb8e5c8c9f77192e937",
+    "title": "Misc Breads",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Sourdough_rye_with_walnuts.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 773,
+    "id": 39,
+    "sha256": "8ad5b6f0c8c549422094152540a568a3484dab9ef84a14952a108c86dc1e419a",
+    "title": "Rye Bread",
+    "width": 1200
+  },
+  {
+    "collection": "BreadPage Images",
+    "file": "original_images/Bhakri_1.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 900,
+    "id": 40,
+    "sha256": "7d3c8190ade2de25b015f7fc03412bc275526fc505d7c9e5cc954d929a4d3dce",
+    "title": "Bhakri",
+    "width": 1200
+  },
+  {
+    "collection": "Other",
+    "file": "original_images/sprint_crew.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 750,
+    "id": 41,
+    "sha256": "58eafdc90385ab70dc1c60a8a52a7487841a14a27ae1ab5bfe07dce52077ea26",
+    "title": "Sprint Crew",
+    "width": 1000
+  },
+  {
+    "collection": "Other",
+    "file": "original_images/bakingsoda.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 678,
+    "id": 42,
+    "sha256": "867daa2846c43ad03e75417b116421c832aee8514d0d6ffa0af231a3a09772d4",
+    "title": "Baking Soda",
+    "width": 1024
+  },
+  {
+    "collection": "Other",
+    "file": "original_images/bostoncream.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 683,
+    "id": 43,
+    "sha256": "ee5f3fa59b8f70be30989c91c3de07b9860ebf040a893556a2934e23120caf6a",
+    "title": "Boston Cream Pie",
+    "width": 1024
+  },
+  {
+    "collection": "Root",
+    "file": "original_images/aevar-gudmundsson-selfoss.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 932,
+    "id": 44,
+    "sha256": "6783506d25070aaba3272226fe6163e27ac0e667ad61307337965691b2f4820d",
+    "title": "Image by Ævar Guðmundsson",
+    "width": 1400
+  },
+  {
+    "collection": "Root",
+    "file": "original_images/reykjavik-sverrir-thorolfsson.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 971,
+    "id": 45,
+    "sha256": "2be42dc2628d263b1decc96d836fcf27f1bd2ba030eebc19005c031e47873d55",
+    "title": "Image by Sverrir Thorolfsson",
+    "width": 992
+  },
+  {
+    "collection": "Root",
+    "file": "original_images/hof-cornell-university-filter.jpg",
+    "focal_point": [
+      518,
+      248,
+      1031,
+      496
+    ],
+    "height": 948,
+    "id": 46,
+    "sha256": "e63018a6dc247a8488f1a33173532988bd660dca69c9667798b30841eba5862e",
+    "title": "Glacier descending near Hof",
+    "width": 1200
+  },
+  {
+    "collection": "Root",
+    "file": "original_images/vik.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 981,
+    "id": 47,
+    "sha256": "f272b41cd9834c2d5b6dd22ed7bdd8b6a81e2e2bf532908d7790589a7e465766",
+    "title": "Old buildings above Vik",
+    "width": 1400
+  },
+  {
+    "collection": "Root",
+    "file": "original_images/Hofn.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 800,
+    "id": 48,
+    "sha256": "70009546a3ee08c596bacc86788528560eb0dfed7e4b6244d6c22cf3ba5eb80e",
+    "title": "Höfn from above",
+    "width": 1200
+  },
+  {
+    "collection": "Root",
+    "file": "original_images/Akranes.jpg",
+    "focal_point": [
+      578,
+      476,
+      1031,
+      537
+    ],
+    "height": 800,
+    "id": 49,
+    "sha256": "b190f08c477085b1683945c12ecc44ae06c47fc250301fd58700061836d675ed",
+    "title": "Akranes",
+    "width": 1200
+  },
+  {
+    "collection": "Other",
+    "file": "original_images/muddy_waters_hUPkmSW.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 672,
+    "id": 51,
+    "sha256": "492f5f2cc26715ae0f0391ba0a8b0512e4b27d5fe3dda804ecee84177843b740",
+    "title": "Muddy Waters",
+    "width": 611
+  },
+  {
+    "collection": "Other",
+    "file": "original_images/olivia_ava.jpeg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 294,
+    "id": 52,
+    "sha256": "6498de896e74b3574907bf01711a64935c881f5441d1b09261ea8db9dc35cb40",
+    "title": "Olivia Ava",
+    "width": 300
+  },
+  {
+    "collection": "Other",
+    "file": "original_images/lightnin_hopkins.jpg",
+    "focal_point": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "height": 162,
+    "id": 53,
+    "sha256": "03ef4e46c3fa3088408a3ea88537e34ec331b98294393149f3e1cc9b37e3f6dc",
+    "title": "Lightnin' Hopkins",
+    "width": 150
+  }
+]

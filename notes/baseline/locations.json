@@ -1,0 +1,302 @@
+[
+  {
+    "address": "Hof 2,\r\nLækjarhús,\r\n785 Öræfi,\r\nIceland",
+    "hours": [
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "MON",
+        "opening_time": "08:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "20:00:00",
+        "day": "TUES",
+        "opening_time": "08:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "20:00:00",
+        "day": "WED",
+        "opening_time": "08:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "17:00:00",
+        "day": "THUR",
+        "opening_time": "08:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "17:00:00",
+        "day": "FRI",
+        "opening_time": "08:00:00"
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "SAT",
+        "opening_time": null
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "SUN",
+        "opening_time": null
+      }
+    ],
+    "id": 64,
+    "lat_long": "63.9095213,-16.7093877",
+    "title": "Hof"
+  },
+  {
+    "address": "Laugavegur 36,\r\n101 Reykjavík,\r\nIceland",
+    "hours": [
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "MON",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "20:00:00",
+        "day": "TUES",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "WED",
+        "opening_time": "06:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "22:00:00",
+        "day": "THUR",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "FRI",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "13:00:00",
+        "day": "SAT",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "SUN",
+        "opening_time": null
+      }
+    ],
+    "id": 65,
+    "lat_long": "64.144018, -21.950953",
+    "title": "Reykjavik"
+  },
+  {
+    "address": "Klettsvegi 1,\r\n870 Vík,\r\nIceland",
+    "hours": [
+      {
+        "closed": false,
+        "closing_time": "20:00:00",
+        "day": "MON",
+        "opening_time": "06:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "21:00:00",
+        "day": "TUES",
+        "opening_time": "05:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "WED",
+        "opening_time": "08:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "19:00:00",
+        "day": "THUR",
+        "opening_time": "07:00:00"
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "FRI",
+        "opening_time": null
+      },
+      {
+        "closed": false,
+        "closing_time": "19:00:00",
+        "day": "SAT",
+        "opening_time": "07:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "12:00:00",
+        "day": "SUN",
+        "opening_time": "09:00:00"
+      }
+    ],
+    "id": 66,
+    "lat_long": "63.419061,-19.0064982",
+    "title": "Vik"
+  },
+  {
+    "address": "Eyravegur,\r\n800 Selfoss,\r\nIceland",
+    "hours": [
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "MON",
+        "opening_time": "08:00:00"
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "TUES",
+        "opening_time": null
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "WED",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "THUR",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "FRI",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "13:00:00",
+        "day": "SAT",
+        "opening_time": "07:00:00"
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "SUN",
+        "opening_time": null
+      }
+    ],
+    "id": 67,
+    "lat_long": "63.9375899, -21.0419085",
+    "title": "Selfoss"
+  },
+  {
+    "address": "Hafnarbraut,\r\n780 Höfn í Hornafirði,\r\nIceland",
+    "hours": [
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "MON",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "20:00:00",
+        "day": "TUES",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "WED",
+        "opening_time": "06:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "22:00:00",
+        "day": "THUR",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "FRI",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "13:00:00",
+        "day": "SAT",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "SUN",
+        "opening_time": null
+      }
+    ],
+    "id": 78,
+    "lat_long": "64.2518583,-15.2037097",
+    "title": "Höfn"
+  },
+  {
+    "address": "Skagabraut 43,\r\n300 Akranes,\r\nIceland",
+    "hours": [
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "MON",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "20:00:00",
+        "day": "TUES",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "WED",
+        "opening_time": "06:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "22:00:00",
+        "day": "THUR",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "18:00:00",
+        "day": "FRI",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": false,
+        "closing_time": "13:00:00",
+        "day": "SAT",
+        "opening_time": "09:00:00"
+      },
+      {
+        "closed": true,
+        "closing_time": null,
+        "day": "SUN",
+        "opening_time": null
+      }
+    ],
+    "id": 79,
+    "lat_long": "64.3214253,-22.0674947",
+    "title": "Akranes"
+  }
+]

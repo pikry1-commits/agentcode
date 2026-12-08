@@ -1,0 +1,39 @@
+{
+  "footer": [
+    "<p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>\"If you read a lot you're well read / If you eat a lot you're well bread.\"</i></p>"
+  ],
+  "top_menu": {
+    "Wagtail Bakery [default]": [
+      {
+        "children": [],
+        "title": "Breads",
+        "url_path": "/home/breads/"
+      },
+      {
+        "children": [],
+        "title": "Locations",
+        "url_path": "/home/locations/"
+      },
+      {
+        "children": [],
+        "title": "Blog",
+        "url_path": "/home/blog/"
+      },
+      {
+        "children": [],
+        "title": "Gallery",
+        "url_path": "/home/gallery/"
+      },
+      {
+        "children": [],
+        "title": "Contact Us",
+        "url_path": "/home/contact-us/"
+      },
+      {
+        "children": [],
+        "title": "About",
+        "url_path": "/home/about/"
+      }
+    ]
+  }
+}
