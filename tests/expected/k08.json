@@ -1,0 +1,31 @@
+{
+ "bug": false,
+ "feature": "초안 · 비공개 페이지는 공개 사이트와 메뉴에 보이지 않는다. (원본: 비밀번호 페이지는 메뉴에 보인다 — 지금 동작을 지킨다)",
+ "key": "k08",
+ "observed": {
+  "members-only": {
+   "in_menu": true,
+   "in_search": [],
+   "in_sitemap": false,
+   "view": {
+    "images": [],
+    "links": [],
+    "status": 200,
+    "text": [
+     "Password required",
+     "You need a password to access this page.",
+     "Password:",
+     "Continue"
+    ]
+   }
+  },
+  "secret-draft": {
+   "in_menu": false,
+   "in_search": [],
+   "in_sitemap": false,
+   "view": {
+    "status": 404
+   }
+  }
+ }
+}

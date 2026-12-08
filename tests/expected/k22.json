@@ -1,0 +1,127 @@
+{
+ "bug": false,
+ "feature": "매장 목록에 매장들이 나열되고, 상세에 주소와 지도 좌표가 나온다.",
+ "key": "k22",
+ "observed": {
+  "detail": {
+   "akranes": {
+    "address": [
+     "Skagabraut 43,",
+     "300 Akranes,",
+     "Iceland"
+    ],
+    "map": [
+     "64.3214253",
+     "-22.0674947"
+    ],
+    "status": 200
+   },
+   "hofn": {
+    "address": [
+     "Hafnarbraut,",
+     "780 Höfn í Hornafirði,",
+     "Iceland"
+    ],
+    "map": [
+     "64.2518583",
+     "-15.2037097"
+    ],
+    "status": 200
+   },
+   "london": {
+    "address": [
+     "Klettsvegi 1,",
+     "870 Vík,",
+     "Iceland"
+    ],
+    "map": [
+     "63.419061",
+     "-19.0064982"
+    ],
+    "status": 200
+   },
+   "new-york": {
+    "address": [
+     "Hof 2,",
+     "Lækjarhús,",
+     "785 Öræfi,",
+     "Iceland"
+    ],
+    "map": [
+     "63.9095213",
+     "-16.7093877"
+    ],
+    "status": 200
+   },
+   "reykjavik": {
+    "address": [
+     "Laugavegur 36,",
+     "101 Reykjavík,",
+     "Iceland"
+    ],
+    "map": [
+     "64.144018",
+     "-21.950953"
+    ],
+    "status": 200
+   },
+   "test-hours-bakery": {
+    "address": [
+     "1 Test Street",
+     "Testville"
+    ],
+    "map": [
+     "10.5",
+     "-20.25"
+    ],
+    "status": 200
+   },
+   "wellington": {
+    "address": [
+     "Eyravegur,",
+     "800 Selfoss,",
+     "Iceland"
+    ],
+    "map": [
+     "63.9375899",
+     "-21.0419085"
+    ],
+    "status": 200
+   }
+  },
+  "index": [
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "Duplicate Hours Bakery",
+    "/locations/duplicate-hours-bakery/"
+   ],
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Test Hours Bakery",
+    "/locations/test-hours-bakery/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ]
+  ]
+ }
+}

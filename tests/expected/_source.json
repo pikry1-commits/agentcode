@@ -1,0 +1,7 @@
+{
+ "legacy_start": "e6ce35a651f0db50841713cae149db1809024bd4",
+ "python": "3.10.22",
+ "django": "4.0.10",
+ "wagtail": "2.16.3",
+ "frozen_location_time": "2026-12-07 10:00 (Mon) 등 테스트마다 고정"
+}

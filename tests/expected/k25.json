@@ -1,0 +1,34 @@
+{
+ "bug": false,
+ "feature": "결과 없음 · 빈 검색어에 각각 안내가 나온다.",
+ "key": "k25",
+ "observed": {
+  "empty_q": {
+   "images": [],
+   "links": [],
+   "status": 200,
+   "text": [
+    "Search results",
+    "You didn’t search for anything!"
+   ]
+  },
+  "no_hit": {
+   "images": [],
+   "links": [],
+   "status": 200,
+   "text": [
+    "Search results",
+    "No results found"
+   ]
+  },
+  "no_q": {
+   "images": [],
+   "links": [],
+   "status": 200,
+   "text": [
+    "Search results",
+    "You didn’t search for anything!"
+   ]
+  }
+ }
+}

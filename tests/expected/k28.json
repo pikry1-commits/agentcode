@@ -1,0 +1,15 @@
+{
+ "bug": false,
+ "feature": "★ 문의를 보내면 감사 화면이 뜬다.",
+ "key": "k28",
+ "observed": {
+  "images": [],
+  "links": [],
+  "status": 200,
+  "text": [
+   "Contact Us",
+   "Thanks!",
+   "We've received your message and will get back to you shortly."
+  ]
+ }
+}

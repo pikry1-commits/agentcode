@@ -1,0 +1,10 @@
+{
+ "bug": false,
+ "feature": "/documents/<id>/<파일명> 다운로드가 된다.",
+ "key": "k37",
+ "observed": {
+  "content": "Bread 3.00\nCake 5.00\n",
+  "status": 200,
+  "url": "/documents/1/price-list.txt"
+ }
+}

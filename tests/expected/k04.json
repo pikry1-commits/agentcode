@@ -1,0 +1,27 @@
+{
+ "bug": false,
+ "feature": "푸터 문구 스니펫이 모든 페이지에 나온다.",
+ "key": "k04",
+ "observed": {
+  "/": [
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "/blog/": [
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "/breads/test-bread-01/": [
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "/no-such-page/": [
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ],
+  "/search/?q=bread": [
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ }
+}

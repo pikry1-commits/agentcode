@@ -1,0 +1,43 @@
+{
+ "bug": true,
+ "feature": "⚠ 모델에 api_fields 가 없어서 커스텀 필드는 노출되지 않는다. 절대 URL에는 Site 설정의 127.0.0.1:8000 이 들어간다(현재 동작).",
+ "key": "k35",
+ "observed": {
+  "home": {
+   "html_url": "http://127.0.0.1:8000/",
+   "keys": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "status": 200
+  },
+  "test-bread-01": {
+   "html_url": "http://127.0.0.1:8000/breads/test-bread-01/",
+   "keys": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "status": 200
+  },
+  "test-hours-bakery": {
+   "html_url": "http://127.0.0.1:8000/locations/test-hours-bakery/",
+   "keys": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "status": 200
+  },
+  "wild-yeast": {
+   "html_url": "http://127.0.0.1:8000/blog/wild-yeast/",
+   "keys": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "status": 200
+  }
+ }
+}

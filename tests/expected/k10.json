@@ -1,0 +1,27 @@
+{
+ "bug": false,
+ "feature": "일반 페이지: StreamField 블록(제목 · 문단 · 이미지 · 인용 · 임베드)이 모두 렌더링된다.",
+ "key": "k10",
+ "observed": {
+  "embeds": [
+   [
+    "Fake bakery video",
+    "https://video.example.com/embed/bread"
+   ]
+  ],
+  "images": [
+   "Roberta Johnson",
+   "Roberta Johnson"
+  ],
+  "links": [],
+  "status": 200,
+  "text": [
+   "All Blocks",
+   "Block heading",
+   "Block paragraph with bold text.",
+   "Block caption - Block attribution",
+   "Block quote text",
+   "Quote Author"
+  ]
+ }
+}

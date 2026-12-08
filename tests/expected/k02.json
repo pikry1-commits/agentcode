@@ -1,0 +1,133 @@
+{
+ "bug": false,
+ "feature": "상단 메뉴에 show_in_menus 페이지가 1단과 하위 드롭다운으로 나온다.",
+ "key": "k02",
+ "observed": {
+  "/": [
+   [
+    1,
+    "Breads",
+    "/breads/"
+   ],
+   [
+    1,
+    "Locations",
+    "/locations/"
+   ],
+   [
+    1,
+    "Blog",
+    "/blog/"
+   ],
+   [
+    1,
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    1,
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    1,
+    "About",
+    "/about/"
+   ],
+   [
+    2,
+    "Our Team",
+    "/about/our-team/"
+   ],
+   [
+    1,
+    "Members Only",
+    "/members-only/"
+   ]
+  ],
+  "/about/": [
+   [
+    1,
+    "Breads",
+    "/breads/"
+   ],
+   [
+    1,
+    "Locations",
+    "/locations/"
+   ],
+   [
+    1,
+    "Blog",
+    "/blog/"
+   ],
+   [
+    1,
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    1,
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    1,
+    "About",
+    "/about/"
+   ],
+   [
+    2,
+    "Our Team",
+    "/about/our-team/"
+   ],
+   [
+    1,
+    "Members Only",
+    "/members-only/"
+   ]
+  ],
+  "/about/our-team/": [
+   [
+    1,
+    "Breads",
+    "/breads/"
+   ],
+   [
+    1,
+    "Locations",
+    "/locations/"
+   ],
+   [
+    1,
+    "Blog",
+    "/blog/"
+   ],
+   [
+    1,
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    1,
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    1,
+    "About",
+    "/about/"
+   ],
+   [
+    2,
+    "Our Team",
+    "/about/our-team/"
+   ],
+   [
+    1,
+    "Members Only",
+    "/members-only/"
+   ]
+  ]
+ }
+}

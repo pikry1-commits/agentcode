@@ -1,0 +1,170 @@
+{
+ "bug": false,
+ "feature": "홈: 히어로(이미지 · 문구 · 버튼), 본문, 추천 섹션 1~3이 나온다.",
+ "key": "k09",
+ "observed": {
+  "images": [
+   "Misc Breads",
+   "Anadama_bread",
+   "Bunanpankatori",
+   "Appam",
+   "Arepa",
+   "Glacier descending near Hof",
+   "Image by Sverrir Thorolfsson",
+   "Old buildings above Vik",
+   "Yeast",
+   "Bedouins",
+   "Ølandshvedebrød",
+   "Baking Soda",
+   "Sandwich Bread",
+   "Boston Cream Pie"
+  ],
+  "links": [
+   [
+    "Learn more about Wagtail",
+    "/about/"
+   ],
+   [
+    "",
+    "/breads/anadama-bread/"
+   ],
+   [
+    "Anadama",
+    "/breads/anadama-bread/"
+   ],
+   [
+    "",
+    "/breads/anpan/"
+   ],
+   [
+    "Anpan",
+    "/breads/anpan/"
+   ],
+   [
+    "",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Appam",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "",
+    "/breads/arepa/"
+   ],
+   [
+    "Arepa",
+    "/breads/arepa/"
+   ],
+   [
+    "staple food",
+    "https://en.wikipedia.org/wiki/Staple_food"
+   ],
+   [
+    "dough",
+    "https://en.wikipedia.org/wiki/Dough"
+   ],
+   [
+    "flour",
+    "https://en.wikipedia.org/wiki/Flour"
+   ],
+   [
+    "water",
+    "https://en.wikipedia.org/wiki/Water"
+   ],
+   [
+    "baking",
+    "https://en.wikipedia.org/wiki/Baking"
+   ],
+   [
+    "agriculture",
+    "https://en.wikipedia.org/wiki/Agriculture#History"
+   ],
+   [
+    "leavened",
+    "https://en.wikipedia.org/wiki/Leaven"
+   ],
+   [
+    "sourdough",
+    "https://en.wikipedia.org/wiki/Sourdough"
+   ],
+   [
+    "",
+    "/locations/new-york/"
+   ],
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "",
+    "/locations/london/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ],
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/"
+   ]
+  ],
+  "status": 200,
+  "text": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+   "Learn more about Wagtail",
+   "Our most excellent bread",
+   "There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+   "Breads",
+   "Anadama",
+   "Anpan",
+   "Appam",
+   "Arepa",
+   "Bread is a staple food prepared from a dough of flour and water, usually by baking. Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture.",
+   "Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+   "Locations",
+   "Hof",
+   "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa …",
+   "Reykjavik",
+   "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o …",
+   "Vik",
+   "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+   "Blog",
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Desserts with Benefits"
+  ]
+ }
+}

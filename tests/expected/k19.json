@@ -1,0 +1,133 @@
+{
+ "bug": false,
+ "feature": "빵 목록은 한 쪽에 12개다. 잘못된 page 값(문자, 0, 범위 밖)에도 500 오류 없이 첫 쪽이나 마지막 쪽을 보여 준다.",
+ "key": "k19",
+ "observed": {
+  "": {
+   "count": 12,
+   "status": 200,
+   "titles": [
+    "Test Bread 01 Origin Egypt Type asdf",
+    "Test Bread 02 Origin Egypt Type asdf",
+    "Test Bread 03 Origin Egypt Type asdf",
+    "Test Bread 04 Origin Egypt Type asdf",
+    "Test Bread 05 Origin Egypt Type asdf",
+    "Test Bread 06 Origin Egypt Type asdf",
+    "Test Bread 07 Origin Egypt Type asdf",
+    "Test Bread 08 Origin Egypt Type asdf",
+    "Test Bread 09 Origin Egypt Type asdf",
+    "Test Bread 10 Origin Egypt Type asdf",
+    "Test Bread 11 Origin Egypt Type asdf",
+    "Test Bread 12 Origin Egypt Type asdf"
+   ]
+  },
+  "0": {
+   "count": 12,
+   "status": 200,
+   "titles": [
+    "Test Bread 13 Origin Egypt Type asdf",
+    "Bolani Origin Afghanistan Type Flatbread",
+    "Black bread Origin Scandinavia Type Rye bread",
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "Bazin Origin Libya Type Unleavened bread",
+    "Bammy Origin Jamaica Type Flatbread",
+    "Baguette Origin France Type Yeast bread",
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "Anpan Origin Japan Type Sweet bun",
+    "Anadama Origin United States (New England) Type Yeast bread"
+   ]
+  },
+  "1": {
+   "count": 12,
+   "status": 200,
+   "titles": [
+    "Test Bread 01 Origin Egypt Type asdf",
+    "Test Bread 02 Origin Egypt Type asdf",
+    "Test Bread 03 Origin Egypt Type asdf",
+    "Test Bread 04 Origin Egypt Type asdf",
+    "Test Bread 05 Origin Egypt Type asdf",
+    "Test Bread 06 Origin Egypt Type asdf",
+    "Test Bread 07 Origin Egypt Type asdf",
+    "Test Bread 08 Origin Egypt Type asdf",
+    "Test Bread 09 Origin Egypt Type asdf",
+    "Test Bread 10 Origin Egypt Type asdf",
+    "Test Bread 11 Origin Egypt Type asdf",
+    "Test Bread 12 Origin Egypt Type asdf"
+   ]
+  },
+  "2": {
+   "count": 12,
+   "status": 200,
+   "titles": [
+    "Test Bread 13 Origin Egypt Type asdf",
+    "Bolani Origin Afghanistan Type Flatbread",
+    "Black bread Origin Scandinavia Type Rye bread",
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "Bazin Origin Libya Type Unleavened bread",
+    "Bammy Origin Jamaica Type Flatbread",
+    "Baguette Origin France Type Yeast bread",
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "Anpan Origin Japan Type Sweet bun",
+    "Anadama Origin United States (New England) Type Yeast bread"
+   ]
+  },
+  "999": {
+   "count": 12,
+   "status": 200,
+   "titles": [
+    "Test Bread 13 Origin Egypt Type asdf",
+    "Bolani Origin Afghanistan Type Flatbread",
+    "Black bread Origin Scandinavia Type Rye bread",
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "Bazin Origin Libya Type Unleavened bread",
+    "Bammy Origin Jamaica Type Flatbread",
+    "Baguette Origin France Type Yeast bread",
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "Anpan Origin Japan Type Sweet bun",
+    "Anadama Origin United States (New England) Type Yeast bread"
+   ]
+  },
+  "<none>": {
+   "count": 12,
+   "status": 200,
+   "titles": [
+    "Test Bread 01 Origin Egypt Type asdf",
+    "Test Bread 02 Origin Egypt Type asdf",
+    "Test Bread 03 Origin Egypt Type asdf",
+    "Test Bread 04 Origin Egypt Type asdf",
+    "Test Bread 05 Origin Egypt Type asdf",
+    "Test Bread 06 Origin Egypt Type asdf",
+    "Test Bread 07 Origin Egypt Type asdf",
+    "Test Bread 08 Origin Egypt Type asdf",
+    "Test Bread 09 Origin Egypt Type asdf",
+    "Test Bread 10 Origin Egypt Type asdf",
+    "Test Bread 11 Origin Egypt Type asdf",
+    "Test Bread 12 Origin Egypt Type asdf"
+   ]
+  },
+  "abc": {
+   "count": 12,
+   "status": 200,
+   "titles": [
+    "Test Bread 01 Origin Egypt Type asdf",
+    "Test Bread 02 Origin Egypt Type asdf",
+    "Test Bread 03 Origin Egypt Type asdf",
+    "Test Bread 04 Origin Egypt Type asdf",
+    "Test Bread 05 Origin Egypt Type asdf",
+    "Test Bread 06 Origin Egypt Type asdf",
+    "Test Bread 07 Origin Egypt Type asdf",
+    "Test Bread 08 Origin Egypt Type asdf",
+    "Test Bread 09 Origin Egypt Type asdf",
+    "Test Bread 10 Origin Egypt Type asdf",
+    "Test Bread 11 Origin Egypt Type asdf",
+    "Test Bread 12 Origin Egypt Type asdf"
+   ]
+  }
+ }
+}

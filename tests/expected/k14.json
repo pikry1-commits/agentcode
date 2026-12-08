@@ -1,0 +1,17 @@
+{
+ "bug": false,
+ "feature": "없는 태그로 들어오면 블로그 목록으로 302 이동하고 안내 메시지가 뜬다.",
+ "key": "k14",
+ "observed": {
+  "final_status": 200,
+  "location": "/blog/",
+  "message": [],
+  "redirects": [
+   [
+    "/blog/",
+    302
+   ]
+  ],
+  "status": 302
+ }
+}

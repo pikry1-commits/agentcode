@@ -1,0 +1,61 @@
+{
+ "bug": false,
+ "feature": "CSS · JS · favicon이 로드되고, 이미지 렌디션 URL이 열린다.",
+ "key": "k06",
+ "observed": {
+  "all_static_found": true,
+  "favicon_status": 404,
+  "own_static": [
+   [
+    "css/bootstrap.min.css",
+    true
+   ],
+   [
+    "css/font-alegreya.css",
+    true
+   ],
+   [
+    "css/font-lato.css",
+    true
+   ],
+   [
+    "css/font-lora.css",
+    true
+   ],
+   [
+    "css/font-open-sans.css",
+    true
+   ],
+   [
+    "css/main.css",
+    true
+   ],
+   [
+    "js/bootstrap.min.js",
+    true
+   ],
+   [
+    "js/jquery-1.12.4.min.js",
+    true
+   ]
+  ],
+  "renditions": {
+   "/": {
+    "all_exist": true,
+    "count": 15
+   },
+   "/all-blocks/": {
+    "all_exist": true,
+    "count": 2
+   },
+   "/blog/": {
+    "all_exist": true,
+    "count": 6
+   },
+   "/breads/": {
+    "all_exist": true,
+    "count": 1
+   }
+  }
+ }
+}

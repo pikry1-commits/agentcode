@@ -1,0 +1,25 @@
+{
+ "bug": false,
+ "feature": "빵 상세에 재료 목록 · 이미지 · 본문이 나온다.",
+ "key": "k18",
+ "observed": {
+  "images": [
+   "Roberta Johnson",
+   "Roberta Johnson"
+  ],
+  "links": [],
+  "status": 200,
+  "text": [
+   "Test Bread 01",
+   "Test bread number 1.",
+   "Body of test bread 1.",
+   "Origin",
+   "Egypt",
+   "Type",
+   "asdf",
+   "Ingredients",
+   "Test Flour",
+   "Test Salt"
+  ]
+ }
+}

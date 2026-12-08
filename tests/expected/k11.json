@@ -1,0 +1,37 @@
+{
+ "bug": false,
+ "feature": "갤러리: 선택한 컬렉션의 이미지가 그리드로 나온다.",
+ "key": "k11",
+ "observed": {
+  "images": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "links": [],
+  "status": 200,
+  "text": [
+   "Gallery",
+   "Some of our best-baked images, from around the world.",
+   "Breads 1",
+   "Breads 2",
+   "Breads 3",
+   "Breads 4",
+   "Breads 5",
+   "Breads 6",
+   "Yeast",
+   "Bedouins",
+   "Ølandshvedebrød",
+   "Soda Bread",
+   "Sandwich Bread"
+  ]
+ }
+}

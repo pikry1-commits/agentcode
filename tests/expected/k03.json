@@ -1,0 +1,91 @@
+{
+ "bug": false,
+ "feature": "빵부스러기 경로가 홈부터 현재 페이지까지 나오고, 링크가 열린다.",
+ "key": "k03",
+ "observed": {
+  "/about/our-team/": {
+   "link_status": [
+    200,
+    200
+   ],
+   "links": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "text": [
+    "Home",
+    "About",
+    "Our Team"
+   ]
+  },
+  "/blog/wild-yeast/": {
+   "link_status": [
+    200,
+    200
+   ],
+   "links": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ]
+   ],
+   "text": [
+    "Home",
+    "Blog",
+    "Tracking Wild Yeast"
+   ]
+  },
+  "/breads/test-bread-01/": {
+   "link_status": [
+    200,
+    200
+   ],
+   "links": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Breads",
+     "/breads/"
+    ]
+   ],
+   "text": [
+    "Home",
+    "Breads",
+    "Test Bread 01"
+   ]
+  },
+  "/locations/test-hours-bakery/": {
+   "link_status": [
+    200,
+    200
+   ],
+   "links": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ]
+   ],
+   "text": [
+    "Home",
+    "Locations",
+    "Test Hours Bakery"
+   ]
+  }
+ }
+}

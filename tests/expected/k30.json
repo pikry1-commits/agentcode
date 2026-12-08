@@ -1,0 +1,31 @@
+{
+ "bug": false,
+ "feature": "필수 항목을 비우고 내면 같은 화면으로 돌아온다.",
+ "key": "k30",
+ "observed": {
+  "images": [],
+  "links": [],
+  "status": 200,
+  "text": [
+   "Contact Us",
+   "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+   "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+   "This field is required.",
+   "Subject",
+   "*",
+   "Your Name",
+   "*",
+   "Your Email",
+   "*",
+   "Purpose",
+   "*",
+   "Comment",
+   "Question",
+   "Feedback",
+   "Body",
+   "*",
+   "What's on your mind?",
+   "Submit"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "bug": true,
+ "feature": "⚠ 오류 문구는 subject 필드만 표시되고, page.intro 는 늘 비어 있다(현재 동작).",
+ "key": "k31",
+ "observed": {
+  "error_texts": [
+   "This field is required."
+  ],
+  "required_fields": [
+   "Subject",
+   "Your Name",
+   "Your Email",
+   "Purpose",
+   "Body"
+  ]
+ }
+}

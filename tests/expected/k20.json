@@ -1,0 +1,53 @@
+{
+ "bug": true,
+ "feature": "⚠ 한 쪽뿐이어도 쪽 링크가 나오고, 링크가 ?page=&page=N 형태다(현재 동작).",
+ "key": "k20",
+ "observed": {
+  "one_page": {
+   "links": [],
+   "text": [
+    "previous",
+    "1 (current)",
+    "next"
+   ]
+  },
+  "two_pages": {
+   "1": {
+    "links": [
+     [
+      "2",
+      "?page=&page=2"
+     ],
+     [
+      "next",
+      "?page=2"
+     ]
+    ],
+    "text": [
+     "previous",
+     "1 (current)",
+     "2",
+     "next"
+    ]
+   },
+   "2": {
+    "links": [
+     [
+      "previous",
+      "?page=1"
+     ],
+     [
+      "1",
+      "?page=&page=1"
+     ]
+    ],
+    "text": [
+     "previous",
+     "1",
+     "2 (current)",
+     "next"
+    ]
+   }
+  }
+ }
+}

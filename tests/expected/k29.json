@@ -1,0 +1,22 @@
+{
+ "bug": false,
+ "feature": "제출 내용이 폼 제출 기록으로 저장된다.",
+ "key": "k29",
+ "observed": {
+  "fields": [
+   "body",
+   "purpose",
+   "subject",
+   "your_email",
+   "your_name"
+  ],
+  "status": 200,
+  "values_shown": {
+   "body": true,
+   "purpose": true,
+   "subject": true,
+   "your_email": true,
+   "your_name": true
+  }
+ }
+}

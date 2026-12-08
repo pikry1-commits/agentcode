@@ -1,0 +1,9 @@
+{
+ "bug": false,
+ "feature": "검색어가 검색 통계(Query hit)로 기록된다.",
+ "key": "k26",
+ "observed": {
+  "hits_after_two_searches": 2,
+  "hits_before": 0
+ }
+}

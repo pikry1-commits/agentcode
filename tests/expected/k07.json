@@ -1,0 +1,24 @@
+{
+ "bug": false,
+ "feature": "없는 URL은 사이트 디자인의 404 페이지로 응답한다.",
+ "key": "k07",
+ "observed": {
+  "status": 404,
+  "text": [
+   "The Wagtail Bakery",
+   "Toggle navigation",
+   "Breads",
+   "Locations",
+   "Blog",
+   "Gallery",
+   "Contact Us",
+   "About",
+   "Our Team",
+   "Members Only",
+   "Page not found",
+   "Sorry, this page could not be found.",
+   "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+   "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  ]
+ }
+}

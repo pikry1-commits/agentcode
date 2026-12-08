@@ -1,0 +1,96 @@
+{
+ "bug": true,
+ "feature": "⚠ 영업 상태 판정의 현재 결함: 화 · 목요일은 늘 닫힘, 휴무 설정 무시, 자정을 넘는 영업은 늘 닫힘, 같은 요일 행이 둘이면 500, 시간대를 보지 않음.",
+ "key": "k23",
+ "observed": [
+  [
+   "mon 07:59 (opens 08:00)",
+   200,
+   [
+    "Sorry, this location is currently closed"
+   ]
+  ],
+  [
+   "mon 08:00 opening exactly",
+   200,
+   [
+    "This location is currently open"
+   ]
+  ],
+  [
+   "mon 10:00",
+   200,
+   [
+    "This location is currently open"
+   ]
+  ],
+  [
+   "mon 18:00 closing exactly",
+   200,
+   [
+    "This location is currently open"
+   ]
+  ],
+  [
+   "mon 18:01 (closes 18:00)",
+   200,
+   [
+    "Sorry, this location is currently closed"
+   ]
+  ],
+  [
+   "tue 10:00 (TUES row)",
+   200,
+   [
+    "Sorry, this location is currently closed"
+   ]
+  ],
+  [
+   "wed 10:00 (closed flag)",
+   200,
+   [
+    "This location is currently open"
+   ]
+  ],
+  [
+   "thu 10:00 (THUR row)",
+   200,
+   [
+    "Sorry, this location is currently closed"
+   ]
+  ],
+  [
+   "sat 23:00 (22:00-02:00)",
+   200,
+   [
+    "Sorry, this location is currently closed"
+   ]
+  ],
+  [
+   "sun 01:00 (after midnight)",
+   200,
+   [
+    "Sorry, this location is currently closed"
+   ]
+  ],
+  [
+   "sun 10:00 (no row)",
+   200,
+   [
+    "Sorry, this location is currently closed"
+   ]
+  ],
+  [
+   "mon 10:00 TIME_ZONE=Asia/Seoul",
+   200,
+   [
+    "This location is currently open"
+   ]
+  ],
+  [
+   "mon 10:00 two MON rows",
+   500,
+   null
+  ]
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "bug": false,
+ "feature": "★ 검색하면 맞는 글 · 빵 · 매장이 나온다.",
+ "key": "k24",
+ "observed": {
+  "baguette": [
+   [
+    "Baguette",
+    "/breads/baguette-french-stick-french-bread/"
+   ]
+  ],
+  "bread": [
+   [
+    "Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Test Bread 01",
+    "/breads/test-bread-01/"
+   ],
+   [
+    "Test Bread 02",
+    "/breads/test-bread-02/"
+   ],
+   [
+    "Test Bread 03",
+    "/breads/test-bread-03/"
+   ],
+   [
+    "Test Bread 04",
+    "/breads/test-bread-04/"
+   ],
+   [
+    "Test Bread 05",
+    "/breads/test-bread-05/"
+   ],
+   [
+    "Test Bread 06",
+    "/breads/test-bread-06/"
+   ],
+   [
+    "Test Bread 07",
+    "/breads/test-bread-07/"
+   ],
+   [
+    "Test Bread 08",
+    "/breads/test-bread-08/"
+   ]
+  ],
+  "hof": [
+   [
+    "Hof",
+    "/locations/new-york/"
+   ]
+  ],
+  "london": [],
+  "sourdough": [
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ],
+  "tea": [],
+  "test hours": [
+   [
+    "Test Hours Bakery",
+    "/locations/test-hours-bakery/"
+   ],
+   [
+    "Duplicate Hours Bakery",
+    "/locations/duplicate-hours-bakery/"
+   ]
+  ],
+  "yeast": [
+   [
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ]
+  ]
+ }
+}
